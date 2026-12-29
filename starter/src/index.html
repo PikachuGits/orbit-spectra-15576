@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>星环采样 · 起始工程</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./deck.css">
+<script type="importmap">{"imports":{"playcanvas":"./playcanvas.min.mjs"}}</script>
+</head>
+<body>
+<main id="board">
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 60 60" width="54" height="54" fill="none" aria-hidden="true">
+      <circle cx="30" cy="30" r="20" stroke="currentColor" stroke-width="3"/>
+      <ellipse cx="30" cy="30" rx="32" ry="9.5" transform="rotate(-38 30 30)" stroke="currentColor" stroke-width="2.5"/>
+      <path d="m30 14 4 12 12 4-12 4-4 12-4-12-12-4 12-4Z" fill="currentColor"/>
+    </svg>
+    <div><h1>星环采样</h1><span>STARTER KIT</span></div>
+  </div>
+  <div class="controls"><button id="reset">重置位置</button></div>
+</header>
+<div class="console">
+ <section class="viewport">
+   <div class="status">
+     <div class="sector"><strong id="sector">01</strong><span> / 02</span><b id="sceneName">近星环</b></div>
+     <div class="clock">
+       <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 5v5l3 2"/></svg>
+       <strong id="remaining">预览</strong>
+     </div>
+     <div id="status"><i></i><span id="phaseText">起始工程</span></div>
+   </div>
+   <div class="field">
+     <canvas id="floor" aria-hidden="true"></canvas>
+     <canvas id="arena" aria-label="星环采样区静态原型。按方向键或触摸方向按钮移动。"></canvas>
+     <canvas id="scope" aria-hidden="true"></canvas>
+     <div id="notice" hidden><b id="big"></b><span id="detail"></span></div>
+   </div>
+   <div class="readings">
+    <div class="sector"><span>X</span><strong id="posX">480</strong></div>
+    <div class="sector"><span>Y</span><strong id="posY">270</strong></div>
+    <div class="sector"><span>AREA</span><strong>960 × 540</strong></div>
+   </div>
+ </section>
+ <aside>
+   <div class="brief">
+     <div class="tag"><i></i> STARTER KIT</div>
+     <h2>星港测试场</h2>
+     <p>按 WASD 或方向键移动飞船。按 R 回到出发点。场景已放置信标、撤离点与掩体模型。</p>
+   </div>
+   <div>
+     <h2>待接入</h2>
+     <p>加入碰撞、弹道、装填和敌方火力。让三座信标可以被采集，用撤离点连接两个关卡。</p>
+   </div>
+   <div>
+     <h2>工程入口</h2>
+     <p>从 src/main.ts 开始。此原型仅限制移动边界，未实现武器、胜负或墙体阻挡。</p>
+   </div>
+ </aside>
+</div>
+<div class="touch">
+ <div class="pad">
+   <button data-key="KeyW" aria-label="向上">↑</button><button data-key="KeyA" aria-label="向左">←</button>
+   <button data-key="KeyD" aria-label="向右">→</button><button data-key="KeyS" aria-label="向下">↓</button>
+ </div>
+ </div>
+<footer>场景原型 · TypeScript / PlayCanvas · WebGL 2</footer>
+<script type="module" src="./main.js"></script>
+</body></html>

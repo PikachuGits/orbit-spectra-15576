@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>星环采样 · ORBIT SPECTRA</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./deck.css">
+<script type="importmap">{"imports":{"playcanvas":"./playcanvas.min.mjs"}}</script>
+</head>
+<body>
+<main id="board">
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 60 60" width="54" height="54" fill="none" aria-hidden="true">
+      <circle cx="30" cy="30" r="20" stroke="currentColor" stroke-width="3"/>
+      <ellipse cx="30" cy="30" rx="32" ry="9.5" transform="rotate(-38 30 30)" stroke="currentColor" stroke-width="2.5"/>
+      <path d="m30 14 4 12 12 4-12 4-4 12-4-12-12-4 12-4Z" fill="currentColor"/>
+    </svg>
+    <div><h1>星环采样</h1><span>ORBIT SPECTRA</span></div>
+  </div>
+  <div class="controls">
+    <button id="pause" disabled><svg viewBox="0 0 20 20"><path d="M6 4v12M14 4v12"/></svg><span>暂停</span></button>
+    <button id="reset"><svg viewBox="0 0 20 20"><path d="M4 7a7 7 0 1 1 0 6M4 2v5h5"/></svg>重置</button>
+  </div>
+</header>
+<div class="console">
+ <section class="viewport">
+   <div class="status">
+     <div class="sector"><strong id="sector">01</strong><span> / 02</span><b id="sceneName">近星环</b></div>
+     <div class="clock">
+       <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/><path d="M10 5v5l3 2"/></svg>
+       <strong id="remaining">00:30</strong>
+     </div>
+     <div id="status"><i></i><span id="phaseText">启动中</span></div>
+   </div>
+   <div class="field">
+     <canvas id="floor" aria-hidden="true"></canvas>
+     <canvas id="arena" aria-label="星环采样区。静止后指向目标射击，收齐三色后从南端撤离。"></canvas>
+     <canvas id="scope" aria-hidden="true"></canvas>
+     <div id="notice" hidden><b id="big"></b><span id="detail"></span></div>
+   </div>
+   <div class="readings">
+     <div class="health"><span>护盾</span><div id="shield"></div></div>
+     <div class="magazine"><span id="reload">弹药</span><strong id="ammo">12</strong><div id="rounds"></div></div>
+     <div class="count"><span>波段</span><strong id="bands">0 / 3</strong></div>
+   </div>
+ </section>
+ <aside>
+   <div class="brief">
+      <div class="tag"><i></i> MISSION <em id="mission">01</em></div>
+      <h2 id="goal">采集三种波段</h2>
+      <p id="help">停下开火，每座信标命中两次。采齐后驶入下方撤离区。</p>
+   </div>
+   <div id="signals"></div>
+   <div class="actions">
+      <button id="start" disabled>开始任务 <span>→</span></button>
+      <button id="demo" disabled><svg viewBox="0 0 20 20"><path d="M6 4v12l10-6Z"/></svg>通关演示</button>
+   </div>
+ </aside>
+</div>
+<div class="touch">
+ <div class="pad">
+   <button data-key="KeyW" aria-label="向上">↑</button><button data-key="KeyA" aria-label="向左">←</button>
+   <button data-key="KeyD" aria-label="向右">→</button><button data-key="KeyS" aria-label="向下">↓</button>
+ </div>
+ <button data-key="ShiftLeft" class="load">装填</button>
+ <button data-key="Space" class="fire">开火</button>
+</div>
+<section class="legend" aria-label="操作说明">
+ <span><kbd>WASD</kbd>移动</span><span><kbd>空格</kbd>自动瞄准射击</span>
+ <span><kbd>IJKL</kbd>定向射击</span><span><kbd>Shift</kbd>装填</span>
+ <span><kbd>P</kbd>暂停</span><span><kbd>R</kbd>重置</span>
+</section>
+<footer><span id="tip">按住鼠标或轻触信标定向射击。红色为敌弹，可借掩体躲避。</span><span class="counter">FRAME &nbsp;<b id="frame">0000</b></span></footer>
+</main>
+<script type="module" src="./main.js"></script>
+</body></html>

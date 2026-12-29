@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: R1 · ready cannot consume input, a new flight has full resources
+ok 1 - R1 · ready cannot consume input, a new flight has full resources
+  ---
+  duration_ms: 0.765917
+  type: 'test'
+  ...
+# Subtest: R2 · normalized motion, world limits and pause isolation
+ok 2 - R2 · normalized motion, world limits and pause isolation
+  ---
+  duration_ms: 0.46975
+  type: 'test'
+  ...
+# Subtest: R2/R4 · player cannot walk through cover and projectile hits it
+ok 3 - R2/R4 · player cannot walk through cover and projectile hits it
+  ---
+  duration_ms: 0.189916
+  type: 'test'
+  ...
+# Subtest: R3 · only fire when stationary, first shot on tick 1 then 13
+ok 4 - R3 · only fire when stationary, first shot on tick 1 then 13
+  ---
+  duration_ms: 0.433084
+  type: 'test'
+  ...
+# Subtest: R3 · magazine floor, 60-tick refill and manual reload
+ok 5 - R3 · magazine floor, 60-tick refill and manual reload
+  ---
+  duration_ms: 0.275583
+  type: 'test'
+  ...
+# Subtest: R4 · center shot to the east starts 340 units away and hits at tick 20
+ok 6 - R4 · center shot to the east starts 340 units away and hits at tick 20
+  ---
+  duration_ms: 0.129458
+  type: 'test'
+  ...
+# Subtest: R4 · stage two north blocker absorbs the sixth projectile step
+ok 7 - R4 · stage two north blocker absorbs the sixth projectile step
+  ---
+  duration_ms: 0.352584
+  type: 'test'
+  ...
+# Subtest: R5 · duplicate frequencies cannot unlock the gate
+ok 8 - R5 · duplicate frequencies cannot unlock the gate
+  ---
+  duration_ms: 0.181917
+  type: 'test'
+  ...
+# Subtest: R5 · automatic fire cycles clear signals and stops at the obstruction
+ok 9 - R5 · automatic fire cycles clear signals and stops at the obstruction
+  ---
+  duration_ms: 2.905833
+  type: 'test'
+  ...
+# Subtest: R6 · edge of exit circle, new map resets resources and sector clock
+ok 10 - R6 · edge of exit circle, new map resets resources and sector clock
+  ---
+  duration_ms: 0.367917
+  type: 'test'
+  ...
+# Subtest: R6/R8 · automatic demo and independent input replay end identically
+ok 11 - R6/R8 · automatic demo and independent input replay end identically
+  ---
+  duration_ms: 1.968583
+  type: 'test'
+  ...
+# Subtest: R7 · seed 15576 idle damage and loss, frozen outcome, clean reset
+ok 12 - R7 · seed 15576 idle damage and loss, frozen outcome, clean reset
+  ---
+  duration_ms: 0.755291
+  type: 'test'
+  ...
+# Subtest: R7 · cover stops incoming fire, incomplete sector times out on tick 1800
+ok 13 - R7 · cover stops incoming fire, incomplete sector times out on tick 1800
+  ---
+  duration_ms: 0.859083
+  type: 'test'
+  ...
+# Subtest: R8 · invalid seed, invalid aim, unrecognized and mutually opposed keys
+ok 14 - R8 · invalid seed, invalid aim, unrecognized and mutually opposed keys
+  ---
+  duration_ms: 0.231708
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 47.44175

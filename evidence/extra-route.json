@@ -1,0 +1,386 @@
+{
+  "stages": [
+    {
+      "name": "gate-closed",
+      "key": "S",
+      "frames": 42,
+      "expected": [
+        42,
+        1,
+        480,
+        438,
+        0,
+        0
+      ],
+      "got": [
+        42,
+        1,
+        480,
+        438,
+        0,
+        0
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "return",
+      "key": "W",
+      "frames": 42,
+      "expected": [
+        84,
+        1,
+        480,
+        270,
+        0,
+        0
+      ],
+      "got": [
+        84,
+        1,
+        480,
+        270,
+        0,
+        0
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "first-room",
+      "key": "Space",
+      "frames": 101,
+      "expected": [
+        185,
+        1,
+        480,
+        270,
+        3,
+        0
+      ],
+      "got": [
+        185,
+        1,
+        480,
+        270,
+        3,
+        0
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "transfer",
+      "key": "S",
+      "frames": 42,
+      "expected": [
+        227,
+        2,
+        480,
+        270,
+        0,
+        0
+      ],
+      "got": [
+        227,
+        2,
+        480,
+        270,
+        0,
+        0
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "side-bands",
+      "key": "Space",
+      "frames": 100,
+      "expected": [
+        327,
+        2,
+        480,
+        270,
+        2,
+        0
+      ],
+      "got": [
+        327,
+        2,
+        480,
+        270,
+        2,
+        0
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "barrier-shot",
+      "key": "I",
+      "frames": 1,
+      "expected": [
+        328,
+        2,
+        480,
+        270,
+        2,
+        0
+      ],
+      "got": [
+        328,
+        2,
+        480,
+        270,
+        2,
+        0
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "barrier-block",
+      "key": "",
+      "frames": 15,
+      "expected": [
+        343,
+        2,
+        480,
+        270,
+        2,
+        1
+      ],
+      "got": [
+        343,
+        2,
+        480,
+        270,
+        2,
+        1
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "detour",
+      "key": "D",
+      "frames": 24,
+      "expected": [
+        367,
+        2,
+        576,
+        270,
+        2,
+        1
+      ],
+      "got": [
+        367,
+        2,
+        576,
+        270,
+        2,
+        1
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "over-wall",
+      "key": "W",
+      "frames": 48,
+      "expected": [
+        415,
+        2,
+        576,
+        78,
+        2,
+        1
+      ],
+      "got": [
+        415,
+        2,
+        576,
+        78,
+        2,
+        1
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "third-band",
+      "key": "Space",
+      "frames": 100,
+      "expected": [
+        515,
+        2,
+        576,
+        78,
+        3,
+        1
+      ],
+      "got": [
+        515,
+        2,
+        576,
+        78,
+        3,
+        1
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "safe-row",
+      "key": "S",
+      "frames": 48,
+      "expected": [
+        563,
+        2,
+        576,
+        270,
+        3,
+        1
+      ],
+      "got": [
+        563,
+        2,
+        576,
+        270,
+        3,
+        1
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "gate-lane",
+      "key": "A",
+      "frames": 24,
+      "expected": [
+        587,
+        2,
+        480,
+        270,
+        3,
+        1
+      ],
+      "got": [
+        587,
+        2,
+        480,
+        270,
+        3,
+        1
+      ],
+      "phase": "playing"
+    },
+    {
+      "name": "evacuate",
+      "key": "S",
+      "frames": 42,
+      "expected": [
+        629,
+        2,
+        480,
+        438,
+        3,
+        1
+      ],
+      "got": [
+        629,
+        2,
+        480,
+        438,
+        3,
+        1
+      ],
+      "phase": "won"
+    }
+  ],
+  "final": {
+    "phase": "won",
+    "seed": 15576,
+    "stage": 2,
+    "frame": 629,
+    "tick": 402,
+    "x": 480,
+    "y": 438,
+    "hp": 2,
+    "ammo": 12,
+    "cooldown": 0,
+    "reload": 0,
+    "shots": 12,
+    "hits": 9,
+    "blocked": 1,
+    "targets": [
+      {
+        "x": 820,
+        "y": 270,
+        "id": 1,
+        "hp": 0
+      },
+      {
+        "x": 480,
+        "y": 76,
+        "id": 2,
+        "hp": 0
+      },
+      {
+        "x": 140,
+        "y": 270,
+        "id": 3,
+        "hp": 0
+      }
+    ],
+    "bands": [
+      1,
+      3,
+      2
+    ],
+    "bolts": 0,
+    "hostile": 2,
+    "reason": "",
+    "demo": false,
+    "captures": [
+      227,
+      402
+    ]
+  },
+  "repeat": [
+    {
+      "seed": 1,
+      "phase": "won",
+      "frame": 434,
+      "captures": [
+        130,
+        304
+      ]
+    },
+    {
+      "seed": 130,
+      "phase": "won",
+      "frame": 434,
+      "captures": [
+        130,
+        304
+      ]
+    },
+    {
+      "seed": 15576,
+      "phase": "won",
+      "frame": 434,
+      "captures": [
+        130,
+        304
+      ]
+    },
+    {
+      "seed": 78131,
+      "phase": "won",
+      "frame": 434,
+      "captures": [
+        130,
+        304
+      ]
+    },
+    {
+      "seed": 4294967295,
+      "phase": "won",
+      "frame": 434,
+      "captures": [
+        130,
+        304
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "orbit-spectra-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run build && node serve.mjs",
+    "build": "tsc -p tsconfig.json && node build.mjs",
+    "preview": "node serve.mjs"
+  },
+  "dependencies": {
+    "playcanvas": "2.5.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}
